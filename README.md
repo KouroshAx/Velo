@@ -16,7 +16,7 @@
 </div>
 
 <p align="center">
-  <img src="docs/images/home.jpg" alt="Velo Home screen in Emerald Obsidian theme">
+  <img src="docs/images/home.png" alt="Velo Home screen in Emerald Obsidian theme">
 </p>
 
 ## About Velo
@@ -66,10 +66,14 @@ Everything you need for daily circumvention and routing lives in one focused win
 
 Velo treats single configs as first-class citizens alongside multi-subscription groups. Click **`Config`** in **Servers** to open the 3-tab importer (**Paste Any**, **Manual**, or **Import File**), or edit, copy, and delete any individual node directly from its card.
 
+<p align="center">
+  <img src="docs/images/themes.png" alt="Velo four built-in themes: Emerald Obsidian, Midnight Cobalt, Amethyst OLED, and Arctic Mist">
+</p>
+
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/servers.jpg" alt="Velo Servers and Add Single Config panel"><br><sub><b>Single Configs & Subscriptions</b> — paste share URIs, raw Xray/V2Ray or Sing-box JSON, WireGuard <code>.conf</code>, import from file, or build manually</sub></td>
-    <td width="50%"><img src="docs/images/themes.jpg" alt="Velo four built-in themes"><br><sub><b>Four Curated Themes</b> — Emerald Obsidian, Midnight Cobalt, Amethyst OLED, and Arctic Mist (Light), plus Compact & Wide layouts</sub></td>
+    <td width="50%" align="center"><img src="docs/images/home.png" alt="Velo Home screen"><br><sub><b>Home & Live Telemetry</b> — one-click connect, Proxy / Split / Global routing switcher, and real-time download/upload speed chart</sub></td>
+    <td width="50%" align="center"><img src="docs/images/settings.png" alt="Velo Settings screen in Amethyst OLED theme"><br><sub><b>Hardened Settings</b> — NDIS/WinDivert Safe Split, Strict Leak Guard, LAN bypass, auto-refresh, and global hotkey</sub></td>
   </tr>
 </table>
 
