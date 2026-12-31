@@ -1,6 +1,6 @@
 [package]
 name = "velo"
-version = "0.0.8-alpha"
+version = "0.0.10-alpha"
 description = "Minimalist Windows V2Ray/Xray client with leak-free per-app split tunneling"
 authors = ["Velo"]
 edition = "2021"

@@ -1403,7 +1403,7 @@ async fn fetch_sub_http(
 ) -> Result<(Vec<ServerNode>, u64, u64, Option<i64>, Option<String>), String> {
     let client = reqwest::Client::builder()
         .timeout(Duration::from_secs(18))
-        .user_agent("Velo/0.0.2 (Xray; Windows)")
+        .user_agent("Velo/0.0.10-alpha (Xray; Windows)")
         .build()
         .map_err(|e| e.to_string())?;
 

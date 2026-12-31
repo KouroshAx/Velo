@@ -1,10 +1,10 @@
-; Velo v0.0.8-alpha — Single-File NSIS Windows Installer Script
+; Velo v0.0.10-alpha — Single-File NSIS Windows Installer Script
 ; Build with: makensis installer\velo.nsi
 
 !include "MUI2.nsh"
 
-Name "Velo 0.0.8-alpha"
-OutFile "..\release\Velo-0.0.8-alpha-Setup-x64.exe"
+Name "Velo 0.0.10-alpha"
+OutFile "..\release\Velo-0.0.10-alpha-Setup-x64.exe"
 InstallDir "$LOCALAPPDATA\Programs\Velo"
 InstallDirRegKey HKCU "Software\Velo" "InstallDir"
 RequestExecutionLevel user
@@ -28,16 +28,16 @@ SetCompressor /SOLID lzma
 
 Section "Velo Core" SecCore
   SetOutPath "$INSTDIR"
-  File "..\release\Velo-0.0.8-alpha\velo.exe"
-  File "..\release\Velo-0.0.8-alpha\xray.exe"
-  File "..\release\Velo-0.0.8-alpha\WinDivert.dll"
-  File "..\release\Velo-0.0.8-alpha\WinDivert64.sys"
-  File "..\release\Velo-0.0.8-alpha\zeltun.dll"
-  File "..\release\Velo-0.0.8-alpha\wintun.dll"
+  File "..\release\Velo-0.0.10-alpha\velo.exe"
+  File "..\release\Velo-0.0.10-alpha\xray.exe"
+  File "..\release\Velo-0.0.10-alpha\WinDivert.dll"
+  File "..\release\Velo-0.0.10-alpha\WinDivert64.sys"
+  File "..\release\Velo-0.0.10-alpha\zeltun.dll"
+  File "..\release\Velo-0.0.10-alpha\wintun.dll"
 
   WriteRegStr HKCU "Software\Velo" "InstallDir" "$INSTDIR"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Velo" "DisplayName" "Velo"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Velo" "DisplayVersion" "0.0.8-alpha"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Velo" "DisplayVersion" "0.0.10-alpha"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Velo" "Publisher" "Velo"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Velo" "DisplayIcon" "$INSTDIR\velo.exe"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Velo" "UninstallString" '"$INSTDIR\Uninstall.exe"'

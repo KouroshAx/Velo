@@ -194,7 +194,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     <div className="space-y-3.5">
       <div>
         <h2 className="text-base font-semibold tracking-tight">Settings</h2>
-        <p className="text-xs v-muted">Velo v0.0.8-alpha · Rust Core</p>
+        <p className="text-xs v-muted">Velo v0.0.10-alpha · Rust Core</p>
       </div>
 
       {/* Sliding 3-Tab Settings Sub-Navigation */}

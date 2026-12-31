@@ -2,7 +2,7 @@ use anyhow::{anyhow, Result};
 use serde::{Deserialize, Serialize};
 use std::time::Duration;
 
-pub const APP_VERSION: &str = "0.0.8-alpha";
+pub const APP_VERSION: &str = "0.0.10-alpha";
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct IpLeakReport {
