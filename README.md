@@ -10,6 +10,7 @@
 [![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%2F%2011-3787e5?style=flat-square)](#getting-started)
 [![Built with Rust & Tauri](https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri%20v2-dea584?style=flat-square)](#build-from-source)
 [![Core](https://img.shields.io/badge/core-Xray--core-a855f7?style=flat-square)](#single-configs--subscriptions)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-48c6a9?style=flat-square)](LICENSE)
 
 [**Getting Started**](#getting-started) · [**Overview**](#about-velo) · [**Features**](#core-features) · [**Single Configs**](#single-configs--subscriptions) · [**What's new**](#whats-new-in-0010-alpha) · [**Build from source**](#build-from-source)
 
@@ -156,4 +157,5 @@ cargo test --manifest-path src-tauri\Cargo.toml --lib parser::tests
 
 - **Bug reports & feature requests:** Open an issue with your Windows version, routing mode (**Proxy** / **Split** / **Global**), and relevant sanitized lines from Velo's logs (`Settings`).
 - **Disclaimer:** Velo is a general-purpose desktop client for Xray-core. You are responsible for ensuring your server configurations and usage comply with applicable laws and service terms. All server names, latencies, and speed graphs shown in screenshots are illustrative UI previews.
+- **License:** [GNU General Public License v3.0](LICENSE) (`GPL-3.0`).
 - **Third-party components:** Built on top of **Xray-core** (MPL-2.0), **WinDivert** (LGPLv3 / GPLv2), **Wintun** (GPLv2), and **Zeltun**. Third-party binaries are not committed to Git history.
